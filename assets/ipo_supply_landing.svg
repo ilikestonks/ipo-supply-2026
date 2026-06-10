@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111c30"/>
+    </linearGradient>
+    <linearGradient id="surge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5a4d"/>
+      <stop offset="1" stop-color="#c0392b"/>
+    </linearGradient>
+    <linearGradient id="tide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b6cb0" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2b6cb0" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe0f5"/>
+      <stop offset="1" stop-color="#7d93b3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="720" fill="url(#bg)"/>
+
+  <!-- faint grid -->
+  <g stroke="#1f2e47" stroke-width="1">
+    <line x1="60" y1="180" x2="600" y2="180"/>
+    <line x1="60" y1="280" x2="600" y2="280"/>
+    <line x1="60" y1="380" x2="600" y2="380"/>
+    <line x1="60" y1="480" x2="600" y2="480"/>
+    <line x1="60" y1="560" x2="600" y2="560"/>
+  </g>
+
+  <!-- header kicker -->
+  <text x="60" y="78" fill="#7f9cc7" font-size="15" letter-spacing="3" font-weight="600">EQUITY RESEARCH · 2026-06-10</text>
+
+  <!-- short title in the poster -->
+  <text x="60" y="120" fill="#f4f7fb" font-size="40" font-weight="800" letter-spacing="-1">The Supply Wave</text>
+  <text x="60" y="152" fill="#aab8cf" font-size="17" font-weight="500">Mega-IPOs vs. the regular-way IPO market</text>
+
+  <!-- baseline -->
+  <line x1="60" y1="560" x2="600" y2="560" stroke="#3a4d6b" stroke-width="2"/>
+
+  <!-- historical absorption-base bars (small, blue) -->
+  <g>
+    <rect x="86"  y="520" width="40" height="40"  fill="url(#bar)" rx="2"/>
+    <rect x="146" y="505" width="40" height="55"  fill="url(#bar)" rx="2"/>
+    <rect x="206" y="495" width="40" height="65"  fill="url(#bar)" rx="2"/>
+    <rect x="266" y="470" width="40" height="90"  fill="url(#bar)" rx="2"/>
+    <rect x="326" y="430" width="40" height="130" fill="url(#bar)" rx="2"/>
+    <!-- 2021 record bar -->
+    <rect x="386" y="372" width="40" height="188" fill="#9fb6d8" rx="2"/>
+    <text x="406" y="362" fill="#9fb6d8" font-size="12" text-anchor="middle" font-weight="600">2021 record</text>
+    <text x="406" y="348" fill="#9fb6d8" font-size="12" text-anchor="middle">$119.6bn</text>
+  </g>
+
+  <!-- the 2026 surge column, towering -->
+  <rect x="470" y="196" width="74" height="364" fill="url(#surge)" rx="3"/>
+  <text x="507" y="186" fill="#ff6f63" font-size="13" text-anchor="middle" font-weight="700">2026 pipeline</text>
+  <text x="507" y="172" fill="#ff8a80" font-size="13" text-anchor="middle" font-weight="700">~$285bn+</text>
+
+  <!-- crowding tide rising over the small bars -->
+  <path d="M60 560 L60 512
+           C 150 500, 230 522, 320 506
+           C 400 492, 450 470, 470 196
+           L 470 560 Z" fill="url(#tide)"/>
+  <path d="M60 512 C 150 500, 230 522, 320 506 C 400 492, 445 472, 470 196"
+        fill="none" stroke="#4f8fd6" stroke-width="2" stroke-opacity="0.8"/>
+
+  <!-- x axis label -->
+  <text x="330" y="596" fill="#6f829e" font-size="13" text-anchor="middle">US IPO gross proceeds — absorption base vs. the 2026 wave</text>
+
+  <!-- bottom strap -->
+  <rect x="0" y="636" width="640" height="84" fill="#0a1019"/>
+  <text x="60" y="676" fill="#e7edf6" font-size="19" font-weight="700">Will concentrated supply crowd out sponsor exits?</text>
+  <text x="60" y="702" fill="#7f9cc7" font-size="14">Primary-source data · multi-agent deep-research · adversarially verified</text>
+</svg>
